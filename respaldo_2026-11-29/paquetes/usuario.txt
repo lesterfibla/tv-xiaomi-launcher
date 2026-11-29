@@ -1,0 +1,16 @@
+﻿package:com.plexapp.android
+package:com.mercadolibre.android.mplay_tv
+package:com.directv.dtvlatam
+package:com.justwatch.justwatch
+package:com.mdstrm.michv
+package:com.wbd.stream
+package:com.mxtech.videoplayer.ad
+package:com.mediastream.tvnplay
+package:com.google.android.videos
+package:org.xbmc.kodi
+package:flar2.homebutton
+package:tv.pluto.android
+package:com.apple.atve.androidtv.appletv
+package:de.motain.iliga
+package:com.disney.disneyplus
+package:com.eltelon.zapping

@@ -1,0 +1,25 @@
+com.miui.tv.analytics: Package com.miui.tv.analytics new state: disabled-user
+com.xiaomi.statistic: Package com.xiaomi.statistic new state: disabled-user
+com.mitv.tvhome.oemtab: Package com.mitv.tvhome.oemtab new state: disabled-user
+com.mitv.tvhome.mitvplus: Package com.mitv.tvhome.mitvplus new state: disabled-user
+com.mitv.tvhome.michannel: Package com.mitv.tvhome.michannel new state: disabled-user
+com.xm.webcontent: Package com.xm.webcontent new state: disabled-user
+fusion.android.tv.demo: Package fusion.android.tv.demo new state: disabled-user
+com.google.android.play.games: Package com.google.android.play.games new state: disabled-user
+com.google.android.feedback: Package com.google.android.feedback new state: disabled-user
+com.android.printspooler: Package com.android.printspooler new state: disabled-user
+com.google.android.marvin.talkback: Package com.google.android.marvin.talkback new state: disabled-user
+com.xiaomi.mimusic2: Package com.xiaomi.mimusic2 new state: disabled-user
+com.google.android.apps.tv.dreamx: Package com.google.android.apps.tv.dreamx new state: disabled-user
+com.xiaomi.mitv.updateservice: Package com.xiaomi.mitv.updateservice new state: disabled-user
+com.mitv.gallery: Package com.mitv.gallery new state: disabled-user
+com.mitv.videoplayer: Package com.mitv.videoplayer new state: disabled-user
+com.xiaomi.mitv.mediaexplorer: Package com.xiaomi.mitv.mediaexplorer new state: disabled-user
+com.google.android.apps.tv.dreamx: re-habilitado 2026-11-29 a pedido del usuario
+Package com.xiaomi.mitv.tvmanager new state: disabled-user
+Package com.mitv.tvhome.atv new state: disabled-user
+Package com.google.android.apps.tv.launcherx new state: disabled-user
+com.google.android.tungsten.setupwraith/.RecoveryActivity
+Package com.google.android.tungsten.setupwraith new state: disabled-user
+Success
+cl.lester.launcher/.MainActivity

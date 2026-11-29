@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="160dp"
+    android:layout_height="90dp"
+    android:layout_margin="6dp"
+    android:focusable="true"
+    android:clickable="true"
+    android:background="@drawable/tile_bg"
+    android:padding="3dp">
+
+    <ImageView android:id="@+id/banner" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="fitXY" android:importantForAccessibility="no" />
+
+    <LinearLayout android:id="@+id/iconBox" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center" android:visibility="gone">
+        <ImageView android:id="@+id/icon" android:layout_width="44dp" android:layout_height="44dp" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textColor="#FFFFFF" android:textSize="12sp"
+            android:maxLines="1" android:ellipsize="end" android:paddingStart="6dp" android:paddingEnd="6dp" />
+        <View android:id="@+id/accentLine" android:layout_width="26dp" android:layout_height="2dp"
+            android:layout_marginTop="8dp" android:visibility="gone" />
+    </LinearLayout>
+</FrameLayout>

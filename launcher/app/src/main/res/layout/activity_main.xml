@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_default">
+
+    <ImageView android:id="@+id/bgA" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="centerCrop" android:alpha="0" android:importantForAccessibility="no" />
+    <ImageView android:id="@+id/bgB" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="centerCrop" android:alpha="0" android:importantForAccessibility="no" />
+    <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/scrim" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="27dp">
+
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <FrameLayout android:id="@+id/logoBand" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_alignParentStart="true" android:layout_centerVertical="true"
+                android:background="@drawable/logo_band" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:paddingTop="8dp" android:paddingBottom="8dp" android:visibility="gone">
+                <ImageView android:id="@+id/logo" android:layout_width="wrap_content" android:layout_height="60dp"
+                    android:maxWidth="320dp" android:adjustViewBounds="true" android:scaleType="fitStart" />
+            </FrameLayout>
+            <TextView android:id="@+id/logoText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_alignParentStart="true" android:layout_centerVertical="true"
+                android:text="TV Lester" android:textColor="#FFFFFF" android:textSize="30sp" android:textStyle="bold"
+                android:shadowColor="#AA000000" android:shadowRadius="6" />
+
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true" android:orientation="horizontal" android:gravity="center_vertical">
+
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="end" android:layout_marginEnd="28dp">
+                    <TextView android:id="@+id/weatherTemp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="#FFFFFF" android:textSize="32sp" android:shadowColor="#AA000000" android:shadowRadius="6"
+                        android:text="--°" />
+                    <TextView android:id="@+id/weatherDesc" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="#DDFFFFFF" android:textSize="12sp" android:shadowColor="#AA000000" android:shadowRadius="4"
+                        android:text="Viña del Mar" />
+                </LinearLayout>
+
+                <View android:layout_width="2dp" android:layout_height="64dp" android:background="#55FFFFFF" android:layout_marginEnd="28dp" />
+
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="end">
+                    <TextClock android:id="@+id/clock" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:format12Hour="HH:mm" android:format24Hour="HH:mm"
+                        android:textColor="#FFFFFF" android:textSize="56sp" android:fontFamily="sans-serif-light"
+                        android:shadowColor="#AA000000" android:shadowRadius="6" android:includeFontPadding="false" />
+                    <TextView android:id="@+id/date" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="#DDFFFFFF" android:textSize="15sp" android:shadowColor="#AA000000" android:shadowRadius="4" />
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="36dp" android:layout_marginBottom="28dp">
+            <TextView android:id="@+id/hint" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_alignParentStart="true" android:layout_centerVertical="true"
+                android:textColor="#FFFFFF" android:textSize="14sp"
+                android:background="@drawable/hint_bg" android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:paddingTop="4dp" android:paddingBottom="4dp" android:visibility="invisible"
+                android:text="Moviendo: usa las flechas y pulsa OK para dejarla" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true" android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:id="@+id/netIcon" android:layout_width="15dp" android:layout_height="15dp"
+                    android:src="@drawable/ic_wifi" android:importantForAccessibility="no" />
+                <TextView android:id="@+id/netText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp" android:layout_marginEnd="16dp" android:textColor="#DDFFFFFF"
+                    android:textSize="11sp" android:shadowColor="#AA000000" android:shadowRadius="4" android:maxLines="1" />
+                <ImageButton android:id="@+id/btnScreensaver" style="@style/TopIcon" android:src="@drawable/ic_moon"
+                    android:contentDescription="Salvapantallas" />
+                <ImageButton android:id="@+id/btnLauncherSettings" style="@style/TopIcon" android:src="@drawable/ic_tune"
+                    android:contentDescription="Ajustes del launcher" />
+                <ImageButton android:id="@+id/btnTvSettings" style="@style/TopIcon" android:src="@drawable/ic_settings"
+                    android:contentDescription="Ajustes del TV" android:layout_marginEnd="0dp" />
+                <View android:id="@+id/inputsSep" android:layout_width="1dp" android:layout_height="22dp"
+                    android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="#66FFFFFF"
+                    android:visibility="gone" />
+                <LinearLayout android:id="@+id/inputsBox" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/grid"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="2dp"
+            android:clipToPadding="false"
+            android:clipChildren="false"
+            android:paddingTop="16dp"
+            android:paddingBottom="0dp"
+            android:scrollbars="none"
+            android:descendantFocusability="afterDescendants" />
+
+    </LinearLayout>
+</FrameLayout>

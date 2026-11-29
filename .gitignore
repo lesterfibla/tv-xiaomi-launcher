@@ -1,0 +1,18 @@
+# Build de Android
+launcher/.gradle/
+launcher/build/
+launcher/app/build/
+launcher/local.properties
+*.apk
+*.keystore
+*.jks
+
+# Respaldo del TV: APKs de terceros y datos del equipo (no se publican)
+respaldo_2026-11-29/apks/
+respaldo_2026-11-29/ajustes/
+respaldo_2026-11-29/diagnostico/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.idea/

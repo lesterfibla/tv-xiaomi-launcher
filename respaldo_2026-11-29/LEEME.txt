@@ -1,0 +1,22 @@
+Respaldo del TV Xiaomi (MiTV-MOOR4, Android 11) - 2026-11-29
+IP del TV: <IP_DEL_TV>:5555 (se ve en Ajustes > Red del TV)
+
+Contenido
+- diagnostico\   getprop, meminfo, dumpsys meminfo, top, df, diskstats, almacenamiento_por_app.txt
+- paquetes\      listas de pm (todos, sistema, usuario, habilitados, deshabilitados, -u),
+                 estado_paquetes.csv (estado de los 145 paquetes), launcher_actual.txt
+- ajustes\       settings list system / secure / global (solo referencia)
+- apks\          APK (base + splits) de las 16 apps de usuario
+- restore.ps1    revierte futuras desactivaciones (pm enable / install-existing) y el launcher
+
+Limitaciones (sin root)
+- NO es una imagen completa del sistema: no incluye datos privados de apps
+  (/data/data), cuentas, contraseñas, ni particiones del sistema.
+- Las apps de sistema no necesitan APK: pm "uninstall --user 0" las deja en la
+  particion del sistema y "cmd package install-existing" las recupera.
+- Si algo grave falla, un restablecimiento de fabrica siempre devuelve el estado
+  original de las apps de sistema (pero borra tus apps y sesiones).
+
+Estado al respaldar: 0 paquetes deshabilitados; com.xiaomi.floatingframe ya estaba
+desinstalado para el usuario 0 (de fabrica o previo). Launcher: Google TV
+(com.google.android.apps.tv.launcherx).

@@ -56,3 +56,11 @@ Dejarlo como inicio: `respaldo_2026-11-29\usar-lester-launcher.ps1 -Ip <IP_DEL_T
 ## Limpieza aplicada (reversible)
 
 Desactivados con `pm disable-user`: telemetría y estadísticas de Xiaomi, Mi TV+, pestaña/promos de Xiaomi, canales Xiaomi, contenido web Xiaomi, modo demo, Play Juegos, Feedback, impresión, TalkBack, música/galería/reproductor/explorador Xiaomi, actualizador de apps Xiaomi, TV Manager, PatchWall y, para usar este launcher, el launcher de Google TV y la recuperación del setup. Todo se revierte con `restore.ps1`.
+
+## Archivos entre el PC y el TV
+
+En `herramientas/` (doble clic):
+- **Traer capturas del TV.bat:** copia las capturas nuevas del TV a `Imágenes\Capturas TV`.
+- **Subir videos al TV.bat:** sube al TV (carpeta `Movies`) lo que pongas en `Vídeos\Para TV`.
+
+La primera vez piden la IP del TV y la guardan en `herramientas/tv-ip.txt` (no se sube al repo). También se puede usar X-plore File Manager en el TV con su servidor WiFi (navegador, puerto 1111) o FTP (puerto 2222), agregado en Windows como ubicación de red.

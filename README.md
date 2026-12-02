@@ -11,6 +11,7 @@ Launcher propio y liviano para un TV Xiaomi A Pro (MiTV-MOOR4, Android 11 / Goog
 - **Apps en dos zonas:** principales (5 por fila) y "poco usadas" (8 por fila), sin destacados ni publicidad. Se ordenan con el control: mantener OK → *Mover* (al cruzar la línea cambian de zona) o *Pasar a…*. También *Ocultar* e *Información de la app*.
 - **Estilos de tarjeta:** colores originales, Grafito, Azul acero, Violeta humo, minimalista solo texto, logos sobre fondo oscuro (la forma del logo en el color de la app) y logos grafito. La tarjeta enfocada recupera su color.
 - **Fondos rotativos** con fundido (intervalo configurable) y pie con "Lester Fibla Saavedra | lesterfibla.com" al final de la lista.
+- **Vuelve a la última entrada al encender:** si al apagar se estaba viendo una entrada HDMI, al encender el TV vuelve a ella (en Google TV lo hacía su launcher, que aquí está desactivado). Requiere `adb shell appops set cl.lester.launcher GET_USAGE_STATS allow`.
 - Al volver al inicio pide el foco de audio, para que no siga sonando una entrada HDMI detrás.
 
 ## Estructura

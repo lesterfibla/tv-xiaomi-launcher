@@ -82,6 +82,18 @@ public class MainActivity extends Activity implements AppAdapter.Listener {
         }
     };
 
+    /** Al apagar anota si se veía una entrada; al encender vuelve a ella (ver PowerResume). */
+    private final BroadcastReceiver powerReceiver = new BroadcastReceiver() {
+        @Override public void onReceive(Context c, Intent i) {
+            if (Intent.ACTION_SCREEN_OFF.equals(i.getAction())) {
+                PowerResume.onScreenOff(MainActivity.this, prefs);
+            } else if (Intent.ACTION_SCREEN_ON.equals(i.getAction())) {
+                // Pequeña espera: al despertar, el sistema trae el inicio al frente.
+                ui.postDelayed(() -> PowerResume.onScreenOn(MainActivity.this, prefs), 1500);
+            }
+        }
+    };
+
     private final BroadcastReceiver pkgReceiver = new BroadcastReceiver() {
         @Override public void onReceive(Context c, Intent i) { Glyph.clear(); loadApps(); }
     };
@@ -150,6 +162,11 @@ public class MainActivity extends Activity implements AppAdapter.Listener {
         if (android.os.Build.VERSION.SDK_INT >= 33) registerReceiver(pkgReceiver, f, Context.RECEIVER_EXPORTED);
         else registerReceiver(pkgReceiver, f);
 
+        IntentFilter pf = new IntentFilter();
+        pf.addAction(Intent.ACTION_SCREEN_OFF);
+        pf.addAction(Intent.ACTION_SCREEN_ON);
+        registerReceiver(powerReceiver, pf);
+
         loadApps();
     }
 
@@ -185,6 +202,7 @@ public class MainActivity extends Activity implements AppAdapter.Listener {
     @Override
     protected void onDestroy() {
         unregisterReceiver(pkgReceiver);
+        unregisterReceiver(powerReceiver);
         io.shutdownNow();
         super.onDestroy();
     }
